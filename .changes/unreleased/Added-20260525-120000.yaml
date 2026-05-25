@@ -1,0 +1,6 @@
+kind: Added
+body: >-
+  Add support for Azure DevOps repositories:
+  stack and submit pull requests with stack navigation comments,
+  authenticating with a Personal Access Token or the Azure CLI.
+time: 2026-05-25T12:00:00.000000-07:00

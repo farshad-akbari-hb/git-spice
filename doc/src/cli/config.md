@@ -233,6 +233,19 @@ Whether to remove the source branch when a Merge Request is merged.
 - `true` (default)
 - `false`
 
+### spice.forge.azureDevops.url
+
+<!-- gs:version unreleased -->
+
+URL of the Azure DevOps instance used for Azure DevOps requests.
+Defaults to `$AZURE_DEVOPS_URL` if set, or `https://dev.azure.com` otherwise.
+
+Set this to your collection URL for on-premise Azure DevOps Server instances.
+Repositories on `dev.azure.com` and `*.visualstudio.com`
+are recognized automatically.
+
+See also [Azure DevOps Server](../setup/auth.md#azure-devops-server).
+
 ### spice.git.indexLockTimeout
 
 <!-- gs:version v0.26.0 -->
